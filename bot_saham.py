@@ -17,7 +17,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # Token dari environment variable
-TOKEN = os.getenv('TELEGRAM_TOKEN')
+TOKEN = os.getenv('8197578763:AAFaOwiYgpKEF6d4daeLDfnZnPWqqZC2nW8')
 SAHAM_LIST = ['BBRI.JK', 'BBCA.JK', 'TLKM.JK', 'ASII.JK', 'GOTO.JK']
 
 # Test Token
